@@ -2,6 +2,18 @@
 
 Template website perusahaan untuk corporate learning, dibuat sebagai proyek portofolio oleh Yanuar Ramadhan.
 
+**Live demo:** https://yanuarmdhn.github.io/novara-learning-template/
+
+## Preview
+
+### Desktop
+
+![Preview desktop Novara Learning](screenshots/preview-desktop.png)
+
+### Mobile
+
+<img src="screenshots/preview-mobile.png" alt="Preview mobile Novara Learning" width="320">
+
 ## Tentang proyek
 
 Novara Learning adalah brand corporate learning dengan tiga lini layanan: Live Learning, Digital Learning, dan Learning Studio. Halaman ini dirancang sebagai company profile satu halaman yang modern dan responsif, dengan identitas visual gradasi biru, ungu, dan pink.
